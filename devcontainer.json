@@ -1,0 +1,21 @@
+{
+    "name": "Java",
+    "image": "mcr.microsoft.com/devcontainers/java:1-21",
+
+    "features": {
+		"ghcr.io/devcontainers/features/java:1": {
+			"version": "none",
+			"installMaven": "true",
+			"mavenVersion": "3.8.6",
+			"installGradle": "false"
+		}
+    },
+
+    "portsAttributes": {
+        "8080": {
+            "protocol": "http"
+        }
+    },
+
+    "forwardPorts": [8080]
+}
